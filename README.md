@@ -1,4 +1,3 @@
-# Honeypot
 # Contrôle d'intégrité de fichier
 
 Petit script Python qui détecte si un fichier a été modifié, en comparant son empreinte **SHA-256** à une empreinte de référence. Chaque vérification est enregistrée dans un journal.
@@ -34,7 +33,7 @@ Le fichier cible doit exister, ainsi que le dossier du fichier de référence. L
 Remplace `integrite.py` par le nom de ton script :
 
 ```bash
-python3 integrite.py
+python3 honey.py
 ```
 
 Sortie si le fichier est intact :
