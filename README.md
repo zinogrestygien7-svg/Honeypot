@@ -61,7 +61,7 @@ Après une modification volontaire, supprime le fichier de référence puis rela
 
 ```bash
 rm path/reference.txt
-python3 integrite.py
+python3 honey.py
 ```
 
 ## Limites
